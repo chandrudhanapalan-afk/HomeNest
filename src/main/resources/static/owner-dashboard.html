@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Owner Dashboard - HomeNest</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="logo">HomeNest</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="properties.html">Properties</a>
+        <a href="add-property.html">Add Property</a>
+        <a href="login.html" id="logoutLink">Logout</a>
+    </nav>
+</header>
+
+<main class="properties-page">
+
+    <div class="properties-heading">
+        <h1>Owner Dashboard</h1>
+        <p>Manage your properties and tenant activities.</p>
+    </div>
+
+    <section class="feature-container">
+
+        <div class="feature-card">
+            <h3>My Properties</h3>
+            <p>View and manage your listed properties.</p>
+            <a href="#myProperties" class="primary-button">
+                Manage Properties
+            </a>
+        </div>
+
+        <div class="feature-card">
+            <h3>Rental Requests</h3>
+            <p>Review tenant rental requests.</p>
+            <a href="rental-requests.html" class="primary-button">
+                View Requests
+            </a>
+        </div>
+
+        <div class="feature-card">
+            <h3>House Visits</h3>
+            <p>Approve or reject house visit requests.</p>
+            <a href="house-visits.html" class="primary-button">
+                Manage Visits
+            </a>
+        </div>
+
+        <div class="feature-card">
+            <h3>Messages</h3>
+            <p>Communicate with interested tenants.</p>
+            <a href="chat.html" class="primary-button">
+                Open Chat
+            </a>
+        </div>
+
+        <div class="feature-card">
+            <h3>Notifications</h3>
+            <p>Check your latest updates.</p>
+            <a href="notifications.html" class="primary-button">
+                View Notifications
+            </a>
+        </div>
+
+    </section>
+
+    <section id="myProperties" class="property-section">
+        <div class="properties-heading">
+            <h2>My Properties</h2>
+            <p>Properties listed by you.</p>
+            <a href="add-property.html" class="primary-button">
+                + Add New Property
+            </a>
+        </div>
+
+        <div id="ownerPropertyList" class="property-list">
+            <p>Loading your properties...</p>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 HomeNest. All rights reserved.</p>
+</footer>
+
+<script src="/js/app.js" defer></script>
+
+</body>
+</html>

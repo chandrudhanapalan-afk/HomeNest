@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - HomeNest</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="logo">HomeNest</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="admin-dashboard.html">Dashboard</a>
+        <a href="login.html">Logout</a>
+    </nav>
+</header>
+
+<main class="properties-page">
+
+    <div class="properties-heading">
+        <h1>Admin Dashboard</h1>
+        <p>Manage users, properties and reports.</p>
+    </div>
+
+    <section class="feature-container">
+
+        <div class="feature-card">
+            <h3>Manage Users</h3>
+            <p>View users and manage their account status.</p>
+            <a href="#users" class="primary-button">View Users</a>
+        </div>
+
+        <div class="feature-card">
+            <h3>Manage Properties</h3>
+            <p>View and manage all listed properties.</p>
+            <a href="#properties" class="primary-button">View Properties</a>
+        </div>
+
+        <div class="feature-card">
+            <h3>Manage Reports</h3>
+            <p>Review and manage submitted reports.</p>
+            <a href="#reports" class="primary-button">View Reports</a>
+        </div>
+
+    </section>
+
+    <section id="users" class="properties">
+        <h2>User Management</h2>
+        <div id="admin-users">
+            <p>Loading users...</p>
+        </div>
+    </section>
+
+    <section id="properties" class="properties">
+        <h2>Property Management</h2>
+        <div id="admin-properties">
+            <p>Loading properties...</p>
+        </div>
+    </section>
+
+    <section id="reports" class="properties">
+        <h2>Report Management</h2>
+        <div id="admin-reports">
+            <p>Reports will appear here.</p>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 HomeNest. All rights reserved.</p>
+</footer>
+
+<script src="/js/app.js" defer></script>
+
+</body>
+</html>

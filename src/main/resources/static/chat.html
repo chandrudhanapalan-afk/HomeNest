@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chat - HomeNest</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+  <div class="logo">HomeNest</div>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="tenant-dashboard.html">Tenant Dashboard</a>
+    <a href="owner-dashboard.html">Owner Dashboard</a>
+    <a href="login.html">Logout</a>
+  </nav>
+</header>
+
+<main class="properties-page">
+
+  <div class="properties-heading">
+    <h1>Messages</h1>
+    <p>Communicate with tenants and property owners.</p>
+  </div>
+
+  <section class="property-results">
+
+    <div id="conversation-list">
+      <h2>Conversations</h2>
+      <p>Your conversations will appear here.</p>
+    </div>
+
+    <div id="chat-messages">
+      <h2>Chat Messages</h2>
+      <p>Select a conversation to view messages.</p>
+    </div>
+
+    <form id="chatForm">
+
+      <label for="messageText">Your Message</label>
+
+      <textarea
+              id="messageText"
+              placeholder="Type your message..."
+              rows="3"
+              required
+      ></textarea>
+
+      <button type="submit" class="primary-button">
+        Send Message
+      </button>
+
+    </form>
+
+  </section>
+
+</main>
+
+<footer>
+  <p>© 2026 HomeNest. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
